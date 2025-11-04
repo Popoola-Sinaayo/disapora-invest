@@ -2,18 +2,17 @@
 export const BOOKING_LINK = "https://www.scheduapp.com/evergreene-software/meeting-with-popoola";
 
 // Company information
-export const COMPANY_NAME = "Diaspora Invest";
-export const COMPANY_TAGLINE = "Invest Back Home with Confidence";
+export const COMPANY_NAME = "Diaspora Express";
+export const COMPANY_TAGLINE = "Your Trusted Hands and Eyes in Nigeria";
 
 // Contact information
-export const EMAIL = "hello@diasporainvest.com";
-export const PHONE = "+1 (555) 123-4567";
+export const PHONE = "+2348129384063";
 
 // Social media links
 export const SOCIAL_LINKS = {
-  twitter: "https://twitter.com/diasporainvest",
-  linkedin: "https://linkedin.com/company/diaspora-invest",
-  instagram: "https://instagram.com/diasporainvest",
+  twitter: "https://twitter.com/diasporaexpress",
+  linkedin: "https://linkedin.com/company/diaspora-express",
+  instagram: "https://instagram.com/diasporaexpress",
 };
 
 // Navigation links

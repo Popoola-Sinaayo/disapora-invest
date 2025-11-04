@@ -14,20 +14,24 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Diaspora Invest - Invest Back Home with Confidence",
-  description: "Discover verified business and investment opportunities in Nigeria. Get trusted hands to monitor your projects while you're abroad.",
-  keywords: "Nigeria investment, diaspora investment, Nigerian business opportunities, project monitoring, verified investments",
-  authors: [{ name: "Diaspora Invest" }],
+  title: "Diaspora Express - Your Trusted Hands and Eyes in Nigeria",
+  description:
+    "Handle everything you need back home - verified business investments, project monitoring, errands, and personal assistance. Get things done in Nigeria without worrying about trust or distance.",
+  keywords:
+    "Nigeria services, diaspora assistance, Nigerian business help, project monitoring, errands Nigeria, personal assistant Nigeria, verified investments Nigeria",
+  authors: [{ name: "Diaspora Express" }],
   openGraph: {
-    title: "Diaspora Invest - Invest Back Home with Confidence",
-    description: "Discover verified business and investment opportunities in Nigeria. Get trusted hands to monitor your projects while you're abroad.",
+    title: "Diaspora Express - Your Trusted Hands and Eyes in Nigeria",
+    description:
+      "Handle everything you need back home - verified business investments, project monitoring, errands, and personal assistance. Get things done in Nigeria without worrying about trust or distance.",
     type: "website",
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Diaspora Invest - Invest Back Home with Confidence",
-    description: "Discover verified business and investment opportunities in Nigeria. Get trusted hands to monitor your projects while you're abroad.",
+    title: "Diaspora Express - Your Trusted Hands and Eyes in Nigeria",
+    description:
+      "Handle everything you need back home - verified business investments, project monitoring, errands, and personal assistance. Get things done in Nigeria without worrying about trust or distance.",
   },
 };
 
