@@ -1,6 +1,21 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
+"use client";
+
 import { BOOKING_LINK } from "@/lib/constants";
 
 export default function Hero() {
+  const handleBookingClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    e.preventDefault();
+    if (
+      typeof window !== "undefined" &&
+      (window as any).gtag_report_conversion
+    ) {
+      (window as any).gtag_report_conversion(BOOKING_LINK);
+    } else {
+      window.open(BOOKING_LINK, "_blank", "noopener,noreferrer");
+    }
+  };
+
   return (
     <section
       id="home"
@@ -37,6 +52,7 @@ export default function Hero() {
               href={BOOKING_LINK}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={handleBookingClick}
               className="group bg-[#E8B23A] text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-[#d4a02e] transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl flex items-center"
             >
               <span>Book a Consultation</span>
